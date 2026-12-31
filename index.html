@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>لمرمورتي، سنة جديدة معاكي</title>
+<meta name="claude:search" content="رسالة حب بمناسبة سنة جديدة. صفحة ليلية فيها ألعاب نارية على شكل قلوب، تفتحها بزرار وتقرأ الرسالة وأنت بتنزل.">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Mada:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;--bg:#190f33;--ink:#fbeff4;--gold:#ffd27a;--rose:#ff6f9c;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Mada,Tahoma,sans-serif;text-align:center}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+main{position:relative;max-width:34rem;margin:auto;padding:0 1.5rem}
+header{min-height:92vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+h1{font:700 clamp(3.4rem,17vw,6rem)/1.5 'Aref Ruqaa',serif;color:var(--gold);margin:0;text-shadow:0 0 30px #ffb34766}
+header p{font-size:1.3rem;margin:.5rem 0 2.5rem}
+button{font:700 1.35rem 'Aref Ruqaa',serif;background:var(--rose);color:#2a0a1c;border:0;border-radius:99px;padding:.7rem 2.2rem;cursor:pointer}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+article p{font-size:1.28rem;line-height:2.1;margin:0 0 4.5rem;white-space:pre-line;text-shadow:0 1px 8px var(--bg),0 0 3px var(--bg);opacity:0;transition:opacity 1.2s}
+article p.on{opacity:1}
+article p.big{font:700 1.75rem/2 'Aref Ruqaa',serif;color:var(--gold)}
+footer{padding:2rem 0 7rem}
+[hidden]{display:none}
+body{background:radial-gradient(120% 70% at 50% 0,#4a1f63,var(--bg) 70%) fixed var(--bg)}
+#open{position:relative;width:min(17rem,80vw);aspect-ratio:3/2;padding:0;border-radius:10px;background:#f7c9d8;box-shadow:0 0 60px #ff6f9c77;perspective:600px}
+#open i{position:absolute;inset:0 0 40%;background:#ee9fba;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s}
+#open b{position:absolute;top:60%;left:50%;translate:-50% -50%;width:3.6rem;height:3.6rem;border-radius:50%;background:#b5173f;color:#fff;font:2rem/3.6rem serif;animation:beat 1.3s infinite;transition:opacity .4s}
+#open.go i{transform:rotateX(180deg)}#open.go b{opacity:0}
+@keyframes beat{15%{scale:1.18}30%{scale:1}}
+#clock{font:700 1.5rem 'Aref Ruqaa',serif;color:var(--gold);margin:2rem 0 0;min-height:3rem}
+section{margin-bottom:3rem}h2{font:700 2rem 'Aref Ruqaa',serif;color:var(--gold)}
+section button{margin:.4rem;font-size:1.15rem}
+#why{min-height:3.5rem;font-size:1.35rem;line-height:1.8}
+@media(prefers-reduced-motion:reduce){article p{opacity:1;transition:none}#open b{animation:none}}
+</style>
+</head>
+<body>
+<canvas></canvas>
+<main>
+<header>
+<h1>مرمورتي</h1>
+<p>من سنة بالظبط قلتلك بحبك<br>والنهارده بقولهالك تاني ♥</p>
+<button id="open" aria-label="افتحي رسالتك"><i></i><b>♥</b></button>
+<p id="clock"></p>
+</header>
+<article hidden><p class="big on">١/١/٢٠٢٦
+اليوم اللي اعترفتلك فيه إني بحبك</p><p class="big on">١/١/٢٠٢٧
+سنة كاملة، ولسه بختارك</p></article>
+<section hidden>
+<h2>حاجات بحبها فيكي</h2>
+<div id="loves"><button data-t="ضحكتك">ضحكتك</button><button data-t="كلامك">كلامك</button><button data-t="حبك ليا">حبك ليا</button><button data-t="خوفك">خوفك</button><button data-t="صوت فرحتك">صوت فرحتك</button></div>
+<p id="why" aria-live="polite">دوسي على كل واحدة</p>
+</section>
+<footer hidden><h2>نكمل السنة الجاية سوا؟</h2><button id="more">أكيد ♥</button><p id="yes" aria-live="polite"></p></footer>
+</main>
+<template id="letter">هتفضلي ف عيني اجمل بنت وعمري ما هشوفك زيك ومش عايز من الدنيا غيرك ولا بطلب حاجه من ربنا غيرك يا روحي و عمري كله بحبك بكل تفصيله فيكي و بموت فيكي يا بطتي 🙃♥🫂
+
+اقل التفاصيل انا بحبها فيکی ضحكتك وكلامك وحبك ليا وخوفك وصوت فرحتك اللي بحس بيها اول مبسمعها 🫂♥🫂
+
+ بحبك يا روحي 🙃♥🫂طلعت معاكي كل المشاعر اللي جوايا حسیت معاكيي بدفا وامان 
+عمري م حسيتو مبقاش ليا في الدنيا غيرك مهما يحصل بجري عليكي انتي الاول انتي وبس بقيتي اهلي وناسي وكل صحابي وبنتي وقبل اي حاجه وهفضل دايما  اقولهالك انتی بنتى يا مرمورتي ♥🫂
+
+مش حبيبتي بس 
+بغیرر عليكي من الهوا وانتي عارفه بحاول دايماً اطمنك ومش هزهق مره اني اطمنك واقولك اني هفضل 
+جمبك يا نورعيني عايز اقولك انك اجمل صدفه حصلتلي فحياتي احسن حاجه حصلتلي 
+في دنيتي يا كل دنيتي ماليا عيني وعايز 
+اقولك اني بحبك موووت يا كتكوتي 🙃♥🫂
+
+وبحب وجودك وبقیت متعود عليكي وعلى 
+وجودك يومي مينفعش يعدي غير وانتي فيه عايز اقولك اني بجد بقیت بعشقك وبحاول اعمل ال عليا وبحاول معملش اي غلط يخسرنا بعض و حقك علي عيني يا بطتي لو جيت في يوم ضايقتك 
+
+بحبك اوي وبفرح اويي لما بسمع صوتك الربع ساعه ولا الساعه اللي بنتكلمهم فون دول عندى بالدنيا وبفصل عن اي حاجه طول منا معاكي بفرح اوي لما بسمعك بتضحكي ونفسي اشوفك بتضحكي دايما ومش عايز حاجه تزعلك وطول منا جمبك مش هخلي حاجه في الدنيا تزعلك عايز اقولك يا مرمورتي ♥🫂
+
+انك اغلي حاجه فحياتي ومستعد اخسرر الدنيا كلها واقف قدام الدنيا كلها لاجلك ولو الكون كلو ف كفه فا انتي الكفتين عندي أصلا ♥🫂
+
+  انتي بقيتي عندي امي وصاحبتي واختي وبنتي 
+وكل حياتي يا روحي وانا هعمل ال عليا كلو عشان نكون ف بيت واحد وهفضل احاول عشانك لاخر نفس فيا والله بموت فيكي يا كتكوتي 🙃♥🫂
+
+وكل الكلام دا 
+میوصفش واحد ف الميه من  الكلام ال جوايا ليكي وكلام الدنيا كله عمرو ما يكفيكي يا نورعيني ♥🫂
+
+انهارده مش بدايه سنه جديده وبس يا بطتي 🙃♥🫂انهارده انا عملت أجمل حاجه في حياتي كلها إني اختارت حياتي معاكي يا كل حياتي ♥🫂 انهارده انا خدت خطوه في حياتي كلها يا بطتي 🙃♥🫂 انهارده ١/١ عمري ما هنسي التاريخ ده كان بدايه سنه مع بعض من سنه و انهارده بدايه سنه مع بعض تاني 🙃♥🫂
+
+سنه كان فيها خناقات  و زعل  و تعب و فرح و خوف سنه كانت فيها كل حاجه كانت معاكي يا بطتي 🙃♥🫂
+
+بحبك يا مامتي اوووووي اوووووووووي اوووووي 🙃♥♥♥♥♥🫂🫂🫂🫂♥♥🫂
+
+انا لو وقعت و بقيت بنسي بس مقدرش إنسي اليوم ده أبدا يا روحي 🙃♥🫂</template>
+<script>
+const $=s=>document.querySelector(s),art=$('article');
+const parts=$('#letter').content.textContent.split('\n\n');
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.15});
+parts.forEach((t,i)=>{const p=document.createElement('p');p.textContent=t;if(i>=parts.length-2)p.className='big';art.append(p);io.observe(p)});
+const c=$('canvas'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W,H,bits=[],stars=[];
+function size(){W=c.width=innerWidth;H=c.height=innerHeight;stars=Array.from({length:80},()=>[Math.random()*W,Math.random()*H,Math.random()*1.6+.3])}
+size();addEventListener('resize',size);
+function burst(bx=W*(.15+Math.random()*.7),by=H*(.1+Math.random()*.4)){
+ if(still)return;
+ const col=['#ffd27a','#ff6f9c','#c9a4ff','#fff'][Math.random()*4|0],s=Math.random()*.12+.16;
+ for(let i=0;i<50;i++){const a=i/50*Math.PI*2;
+  bits.push({x:bx,y:by,vx:16*Math.sin(a)**3*s,vy:-(13*Math.cos(a)-5*Math.cos(2*a)-2*Math.cos(3*a)-Math.cos(4*a))*s,l:1,col})}
+}
+function draw(t){
+ x.clearRect(0,0,W,H);x.fillStyle='#fff';
+ for(const [a,b,r] of stars){x.globalAlpha=still?.5:.35+.3*Math.sin(t/900+a);x.fillRect(a,b,r,r)}
+ if(!still){x.font='16px serif';x.fillStyle='#ff8fb3';for(let i=0;i<14;i++){const y=H+20-(t/(25+i*3)+i*137)%(H+40);x.globalAlpha=.35;x.fillText('♥',(i*97+Math.sin(t/1200+i)*18+W)%W,y)}}
+ bits=bits.filter(p=>p.l>0);
+ for(const p of bits){p.x+=p.vx;p.y+=p.vy;p.vx*=.965;p.vy=p.vy*.965+.018;p.l-=.011;x.globalAlpha=Math.max(p.l,0);x.fillStyle=p.col;x.beginPath();x.arc(p.x,p.y,2.2,0,7);x.fill()}
+ requestAnimationFrame(draw)
+}
+requestAnimationFrame(draw);
+burst();setInterval(()=>!document.hidden&&scrollY<innerHeight&&burst(),1400);
+addEventListener('pointerdown',e=>burst(e.clientX,e.clientY));
+const party=()=>{for(let i=0;i<6;i++)setTimeout(burst,i*220)};
+$('#open').onclick=e=>{e.currentTarget.classList.add('go');party();setTimeout(()=>{art.hidden=$('section').hidden=$('footer').hidden=false;art.scrollIntoView({behavior:still?'auto':'smooth'})},still?0:1500)};
+const seen=new Set;
+$('#loves').onclick=e=>{const t=e.target.dataset.t;if(!t)return;seen.add(t);$('#why').textContent=seen.size<5?'بحب '+t+' يا بطتي 🙃♥':'وبحبك كلك على بعضك يا مرمورتي ♥🫂';burst(e.clientX||W/2,e.clientY||H/2)};
+$('#more').onclick=()=>{party();setTimeout(party,900);$('#yes').textContent='كل سنة وانتي حبيبتي وبنتي وكل حياتي 🫂♥'};
+const midnight=new Date(2027,0,1),start=new Date(2026,0,1);let rang=Date.now()>=midnight;
+function tick(){const n=Date.now(),s=Math.ceil((midnight-n)/1000);
+ if(s>0){$('#clock').textContent='فاضل على عيد حبنا '+[s/3600,s/60%60,s%60].map(v=>String(v|0).padStart(2,'0')).join(':')}
+ else{$('#clock').textContent='كل سنة وإحنا سوا ♥ '+Math.floor((n-start)/864e5)+' يوم من ساعة ما قلتلك بحبك';if(!rang){rang=true;party();setTimeout(party,1200)}}}
+tick();setInterval(tick,1000);
+</script>
+</body>
+</html>
